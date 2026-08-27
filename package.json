@@ -1,0 +1,15 @@
+{
+  "name": "assessment",
+  "version": "1.0.0",
+  "description": "あなたのいいところ診断ゲーム",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "devDependencies": {
+    "@stylistic/eslint-plugin": "^5.10.0",
+    "eslint": "^10.9.1"
+  }
+}
